@@ -1,0 +1,85 @@
+.packages{
+    padding: 200px 20px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+    
+    
+}
+.pack-1 , .pack-2 , .pack-3{
+   width: 350px;
+  height: 450px;
+  background-color: rgb(43, 43, 43);
+  background: url("C:\fitness\fitness\src\images\download (4).jpg");
+  background-position: center;
+  background-repeat: no-repeat;   
+ background-size:cover;
+  border: 2px solid black;
+  border-radius: 20px;
+  transition: all 2s ease-out;
+  color: rgb(237, 239, 235);
+  font-weight: 100;
+  border-bottom: 2px solid rgb(243, 146, 28);
+  
+
+  opacity: 0;
+  transform: rotateY(90deg);
+  transform-style: preserve-3d;
+
+  animation: flippack 2s ease-out forwards;
+}
+
+@keyframes flippack {
+  0% {
+    opacity: 0;
+    transform: rotateY(90deg);
+  }
+  60% {
+    opacity: 1;
+    transform: rotateY(-10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateY(0deg);
+  }
+}
+.pack-1 ul,
+.pack-2 ul,
+.pack-3 ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pack-1 li,
+.pack-2 li,
+.pack-3 li {
+  display: block; 
+  color: rgb(240, 246, 240);
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: left;
+  position: relative;
+  left: 60px;
+}
+.gpybtn{
+  color: rgb(205, 134, 3);
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.63);
+  position: relative;
+  top: 60px;
+  width: 130px;
+  height: 30px;
+  border: none;
+  box-shadow: 0 0 10px rgb(121, 79, 0);
+  transition: all  0.5s ease;
+}
+.gpybtn:hover{
+  box-shadow: 0 0 12px rgb(251, 176, 36);
+  color:rgba(251, 165, 6, 0.996) ;
+}
+
+
+

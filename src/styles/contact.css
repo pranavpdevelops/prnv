@@ -1,0 +1,82 @@
+.contact{
+    background-color: black;
+    padding: 180px 20px;
+     background: url("C:\fitness\fitness\src\images\Free-download-Fitness-Wallpaper-HD (1).jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.form{
+
+    width: 400px;
+    height: 500px;
+    border-radius:  50px;
+    position: relative;
+    left: 520px;
+    bottom: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 10px rgb(182, 82, 0);
+    transition: all 0.5s ease;
+
+    opacity: 0;
+    transform: translateY(60px);
+    animation: formslide 1s ease-out forwards;
+    
+} 
+@keyframes formslide{
+    from{
+        opacity: 0;
+        transform:translateY(60px)
+    }
+    to{
+        opacity: 1;
+        transform:translateY(0)
+    }
+}
+
+
+.contact H2{
+    color: rgba(240, 248, 255, 0.568);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: relative;
+    bottom: -10px;
+}
+.form input{
+    background: transparent;
+    outline: none;
+    border: none;
+    border-bottom: 2px solid rgba(246, 203, 118, 0.356);
+    transition: all 0.6s ease;
+    padding: 7px 20px ;
+    width: 250px;
+    color: white
+
+}
+.form:hover{
+    box-shadow: 0 0 12px rgb(184, 115, 3);
+}
+
+.btnmain{
+    width: 160px;
+    background-color: transparent;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 0 10px rgb(160, 108, 3);
+    color: rgb(247, 253, 248);
+    transition: all 0.5s ease;
+}
+.btnmain:hover{
+    box-shadow: 0 0 12px rgb(252, 190, 5);
+}
+.form p {
+  position: relative;
+  top: -10px; 
+  color:red;
+  left: 0px;
+  font-size: small;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+input::placeholder{
+    color: rgba(240, 255, 255, 0.788);
+}
+

@@ -1,0 +1,192 @@
+
+.homepage {
+
+  color: rgb(247, 248, 246);
+  padding: 300px 20px;
+  transition:  0.4s ease;
+   background: url("../images/Man-Fitness-Wallpaper-HD.jpg");
+
+    background-position: top 110px center;
+    background-repeat: no-repeat;
+    background-size: 1000px;
+  background-color: #000000;
+ 
+}
+
+
+
+.registerbtn {
+ width: 200px;
+  height: 30px;
+  border-radius: 20px;
+  background-color: #000000;
+  color: rgb(248, 161, 31);
+  font-weight: 500;
+  border: 2px solid rgb(221, 148, 12);;
+  cursor: pointer;
+  position: relative;
+  right:0px;
+  top: -50px;
+
+  
+  opacity: 0;
+  transform: translateY(40px);
+  animation: buttonSlide 1.2s ease-out 0.6s forwards;
+  transition: background-color 0.4s ease, color 0.3s ease , box-shadow 0.4s ease;
+}
+
+.registerbtn:hover {
+  background-color: rgb(255, 137, 47);
+  color: black;
+  box-shadow: 0 0 14px rgb(243, 163, 66);
+}
+
+
+@keyframes buttonSlide {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.homepage h2{
+ 
+  color: rgb(205, 124, 4);
+  position: relative;
+  top: -100px;
+  
+
+  opacity: 0;
+  transform: translateX(-50px);
+ animation: slideh1 1.2s ease-out forwards;
+    
+}
+
+@keyframes slideh1{
+     from{
+        opacity: 0;
+        transform: translateX(-50px);
+     }
+     to{
+        opacity: 1;
+        transform: translateX(0);
+     }
+}
+.homepage h4 {
+  font-weight: 300;   
+  color: rgba(248, 246, 242, 0.89); 
+  position: relative;  
+  top: -100px;  
+  text-align: justify; 
+  line-height: 1.6; 
+  max-width: 1200px;   
+  margin:  0 auto;   
+
+
+  opacity: 0;
+  transform: translateX(50px);
+  animation: slideH2 1.2s ease-out forwards;
+
+
+}
+@keyframes slideH2{
+    from{
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+  }
+
+.homepageVideo{
+  width: 1000px;
+  height: 400px;
+  box-shadow: 0 0 11px rgb(233, 154, 7);;
+}
+.div1 p {
+  text-align: justify;
+  position: relative;
+  left: -10px;
+  margin: 0 auto;
+  max-width: 1200px;
+ line-height: 1.5;
+}
+.gymvideo2{
+   width: 1000px;
+  height: 400px;
+  position: relative;
+  top: 100px;
+  box-shadow: 0 0 11px rgb(250, 166, 10);;
+}
+.div2 p {
+    text-align: justify;
+  position: relative;
+  left: -10px;
+  top: 170px;
+  margin: 0 auto;
+  max-width: 1200px;
+  line-height: 1.5;
+}
+.gymvideo3{
+   width: 1000px;
+  height: 400px;
+  position: relative;
+  top: 230px;
+  box-shadow: 0 0 11px rgb(250, 166, 10);;
+}
+.dv{
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 60px;
+  position: relative;
+  z-index: 1;
+
+}
+.dv1{
+  max-width: 380px;
+  line-height: 1.5;
+}
+.dv2{
+max-width: 350px;
+  line-height: 1.5;
+}
+.dv3{
+max-width: 350px;
+  line-height: 1.5;
+}
+.dv h2{
+  position: relative;
+  top: 190px;
+  color: rgb(246, 219, 194);
+}
+.bgvd{
+  position: absolute;
+  width: 600px;
+  height: 400px;
+  z-index: -1;
+  top: 400px;
+ opacity: 0.3;
+}
+.dv p{
+  position: relative;
+  top: 200px;
+}
+.scrollArrowBtn {
+ background-color: rgb(6, 6, 6);
+ color: rgba(240, 248, 255, 0.427);
+ position: relative;
+ top: 200px;
+ left: 720px;
+ border: none;
+ font-size: 50px;
+}
+
+
+
